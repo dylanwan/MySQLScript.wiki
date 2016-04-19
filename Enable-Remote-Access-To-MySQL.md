@@ -8,3 +8,13 @@ Here is the entries in /etc/my.cnf
 [mysqld]
 bind-address=<ip address>
 ```
+
+## Restart MySQL
+
+```
+sudo /etc/init.d/mysql restart
+```
+
+
+## Grant the access to the remote machines
+
